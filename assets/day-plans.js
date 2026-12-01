@@ -32,10 +32,10 @@ const plans = [
   {
     date: 'Sat · Dec 5', title: 'Hollywood & city views',
     weather: ['LA 19° / 12°C', 'Clouds and sun; a shower is possible.', weatherLinks.la],
-    stops: [stop('Griffith Observatory · Hollywood Sign viewpoint', 'Griffith Observatory Hollywood Sign view', 'See the Sign and city from the Observatory grounds before sunset; no hike required.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
+    stops: [stop('Griffith Observatory grounds · Hollywood Sign viewpoint', 'Griffith Observatory Hollywood Sign view', 'Outdoor viewpoint for the Sign and city before sunset; no hike planned.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
     lunch: at('flavor', 'Burbank Indian lunch after a slower start.'),
     dinner: at('weho', 'Indian dinner near Hollywood or West Hollywood.'),
-    note: 'A lighter day after the late arrival. Prioritize Griffith Observatory and choose a short Hollywood walk.'
+    note: 'A lighter day after the late arrival. Prioritize the outdoor Griffith viewpoint and choose a short Hollywood walk.'
   },
   {
     date: 'Sun · Dec 6', title: 'Malibu & beaches',
@@ -56,7 +56,7 @@ const plans = [
   {
     date: 'Tue · Dec 8', title: 'Los Angeles highlights',
     weather: ['LA 20° / 11°C', 'Sunny outlook.', weatherLinks.la],
-    stops: [stop('Getty Center', 'Getty Center Los Angeles', 'Main art and culture stop.'), stop('Lake Hollywood Park · Hollywood Sign view', 'Lake Hollywood Park Hollywood Sign', 'Optional closer photo stop if time and traffic allow; no hike required.', true), stop('Beverly Hills Sign', 'Beverly Hills Sign', '', true), stop('Rodeo Drive', 'Rodeo Drive Beverly Hills', '', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', '', true), stop('Urban Light at LACMA', 'Urban Light LACMA', '', true), stop('The Grove', 'The Grove Los Angeles', '', true), stop('Olvera Street', 'Olvera Street Los Angeles', 'Additional cultural option.', true)],
+    stops: [stop('Beverly Hills Sign', 'Beverly Hills Sign', 'Easy city photo stop.'), stop('Rodeo Drive', 'Rodeo Drive Beverly Hills', 'Short stroll for architecture and window shopping.'), stop('Lake Hollywood Park · Hollywood Sign view', 'Lake Hollywood Park Hollywood Sign', 'Optional closer photo stop if time and traffic allow; no hike required.', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', 'Optional food stop if choosing downtown.', true), stop('The Grove', 'The Grove Los Angeles', '', true), stop('Olvera Street', 'Olvera Street Los Angeles', 'Optional cultural street stop.', true)],
     lunch: at('weho'),
     dinner: at('flavor', 'Burbank dinner after the city day.'),
     note: 'Choose a Westside or downtown focus; crossing all of LA in one day adds traffic.'
@@ -80,7 +80,7 @@ const plans = [
   {
     date: 'Fri · Dec 11', title: 'Red Rock & Las Vegas',
     weather: ['Vegas 17° / 5°C', 'Sunny outlook.', weatherLinks.vegas],
-    stops: [stop('Red Rock Canyon Visitor Center', 'Red Rock Canyon Visitor Center Nevada', 'Reserve timed entry for the scenic drive.'), stop('Red Rock Canyon Scenic Drive', 'Red Rock Canyon Scenic Drive', '13-mile loop with roadside viewpoints; hiking is optional.'), stop('Calico Hills overlook', 'Calico Hills Red Rock Canyon', 'Short scenic photo stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Evening show if operating.')],
+    stops: [stop('Red Rock Canyon Scenic Drive', 'Red Rock Canyon Scenic Drive', 'Reserve timed entry for the 13-mile loop; hiking is optional.'), stop('Calico Hills overlook', 'Calico Hills Red Rock Canyon', 'Short scenic photo stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Evening show if operating.')],
     lunch: meal('Flexible lunch after Red Rock', 'Choose a convenient restaurant on the way back to the city.', 'restaurants near Red Rock Canyon Las Vegas'),
     dinner: at('taj', 'Indian dinner on the south Strip; confirm hours.'),
     note: 'Red Rock timed entry is required from 8 AM to 5 PM in December. Keep the rest of the day flexible.'
@@ -96,7 +96,7 @@ const plans = [
   {
     date: 'Sun · Dec 13', title: 'Las Vegas → Phoenix',
     weather: ['Vegas 15° / 3°C', 'Cloudy; afternoon rain possible.', weatherLinks.vegas],
-    stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hoover Dam', 'Hoover Dam', 'Optional viewpoint or visitor center stop; allow extra time for parking and security.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Phoenix arrival', 'Phoenix AZ')],
+    stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hoover Dam exterior viewpoints', 'Hoover Dam', 'Optional outdoor view only; allow extra time for parking and security.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Phoenix arrival', 'Phoenix AZ')],
     lunch: meal('Flexible road lunch', 'Choose Kingman or another convenient stop. No Indian meal is planned along this leg.', 'restaurants Kingman AZ'),
     dinner: at('city', 'Indian dinner in Phoenix after returning.'),
     note: 'Vegas–Phoenix is about 4 hours 40 minutes nonstop; Hoover Dam adds time. Phoenix is one hour ahead of Las Vegas in December. Recheck weather and roads.'
