@@ -1,6 +1,6 @@
 # LAndBeyond
 
-Southwest road trip itinerary for December 3–13, 2026.
+Los Angeles and Las Vegas road trip itinerary for December 4–13, 2026, starting and ending in Phoenix. The site includes daily plans, optional stops, Indian dining links, weather cards, and a forecast refresh button.
 
 Site URL: https://sr1karpk150.github.io/LAndBeyond/
 

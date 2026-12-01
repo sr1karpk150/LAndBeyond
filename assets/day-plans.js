@@ -2,10 +2,7 @@ const mapsUrl = query => 'https://www.google.com/maps/search/?api=1&query=' + en
 const weatherLinks = {
   la: 'https://www.accuweather.com/en/us/los-angeles/90012/10-day-weather-forecast/347625',
   anaheim: 'https://www.accuweather.com/en/us/anaheim/92805/10-day-weather-forecast/327150',
-  springdale: 'https://www.accuweather.com/en/us/springdale/84767/10-day-weather-forecast/2196018',
-  bryce: 'https://www.accuweather.com/en/us/bryce-canyon/84764/10-day-weather-forecast/2628067',
-  page: 'https://www.accuweather.com/en/us/page/86040/10-day-weather-forecast/2132885',
-  grand: 'https://www.accuweather.com/en/us/grand-canyon/86023/10-day-weather-forecast/2123834'
+  vegas: 'https://www.accuweather.com/en/us/las-vegas/89101/10-day-weather-forecast/329506'
 };
 const restaurants = {
   monsoon: ['Monsoon Indian Cuisine · Palm Desert', '72221 Highway 111; dinner service is listed to 9 PM.', 'Monsoon Indian Cuisine Palm Desert CA', 'https://monsoonindianrestaurant.com/'],
@@ -13,8 +10,8 @@ const restaurants = {
   weho: ['Flavor of India · West Hollywood', '7950 Sunset Blvd; lunch or dinner during the LA day.', 'Flavor of India West Hollywood CA', 'https://flavorofindia.com/contact/'],
   fitoor: ['Fitoor · Santa Monica', '1755 Ocean Ave; Indian food near the pier.', 'Fitoor Santa Monica CA', 'https://www.eatdrinkfitoor.com/santa-monica-ca'],
   urban: ['Urban Punjab · Garden Grove', '12549 Harbor Blvd; near the Anaheim stay.', 'Urban Punjab Garden Grove CA', 'https://theurbanpunjab.com/'],
-  mint: ['Mint Indian Bistro · St. George', '918 N 2720 E; dine in or pick up before Zion.', 'Mint Indian Bistro St George UT', 'https://www.mintbistro.com/locations/st-george-utah/'],
-  little: ['Little India · Page', '614 N Navajo Dr; lunch and dinner service.', 'Little India Page AZ', 'https://littleindiaut.com/locations/'],
+  mintvegas: ['Mint Indian Bistro · Near the Strip', '730 E Flamingo Rd; a short drive from the central Strip.', 'Mint Indian Bistro Near The Strip Las Vegas', 'https://pages.mintbistro.com/locations/flamingo-las-vegas/'],
+  taj: ['Taj Palace · Las Vegas Strip', '115 E Tropicana Ave, inside OYO Hotel & Casino; confirm service hours.', 'Taj Palace OYO Las Vegas', 'https://tajpalacevegas.com/'],
   city: ['City of Spice · Phoenix', '2945 E Bell Rd; Sunday dinner after the drive.', 'City of Spice Phoenix AZ', 'https://cityofspice.com/']
 };
 const meal = (name, detail, query = '', website = '') => ({ name, detail, query, website });
@@ -25,28 +22,20 @@ const at = (key, detail) => {
 const stop = (name, query = name, detail = '', optional = false) => ({ name, query, detail, optional });
 const plans = [
   {
-    date: 'Thu · Dec 3', title: 'Phoenix → Los Angeles',
-    weather: ['LA 21° / 14°C', 'Passing shower possible near arrival.', weatherLinks.la],
-    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Leave around 4 PM MST.'), stop('Palm Desert meal stop', 'Palm Desert CA'), stop('Glendale / Burbank overnight', 'Burbank CA')],
-    lunch: meal('Before departure in Phoenix', 'Eat before the 4 PM drive or bring a simple road meal.'),
-    dinner: at('monsoon', 'Indian dinner in Palm Desert if arrival is before closing.'),
-    note: 'Confirm dinner timing; Palm Desert is a meal stop, not a sightseeing detour.'
+    date: 'Fri · Dec 4', title: 'Phoenix → Los Angeles',
+    weather: ['LA 18° / 9°C', 'Cloudy; a shower is possible.', weatherLinks.la],
+    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Finish work, then leave around 4 PM MST if practical.'), stop('Palm Desert meal stop', 'Palm Desert CA', 'Dinner only if arrival is before restaurant closing.'), stop('Glendale / Burbank overnight', 'Burbank CA')],
+    lunch: meal('Before departure in Phoenix', 'Eat before the evening drive or bring a simple road meal.'),
+    dinner: at('monsoon', 'Indian dinner in Palm Desert if arrival is before closing; otherwise take a flexible road meal.'),
+    note: 'Expect a late LA arrival after the Friday evening drive. Arizona is one hour ahead of California in December.'
   },
   {
-    date: 'Fri · Dec 4', title: 'Work + Hollywood',
-    weather: ['LA 18° / 9°C', 'A morning shower is possible.', weatherLinks.la],
-    stops: [stop('Griffith Observatory · Hollywood Sign viewpoint', 'Griffith Observatory Hollywood Sign view', 'See the Sign and city from the Observatory grounds before sunset; no hike required.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
-    lunch: at('flavor', 'Burbank lunch if the work schedule allows.'),
-    dinner: at('flavor'),
-    note: 'Keep Hollywood stops short after work, especially if rain lingers.'
-  },
-  {
-    date: 'Sat · Dec 5', title: 'Universal Studios Hollywood',
+    date: 'Sat · Dec 5', title: 'Hollywood & city views',
     weather: ['LA 19° / 12°C', 'Clouds and sun; a shower is possible.', weatherLinks.la],
-    stops: [stop('Universal Studios Hollywood'), stop('Studio Tour', 'Universal Studios Hollywood Studio Tour'), stop('Super Nintendo World', 'Super Nintendo World Universal Studios Hollywood'), stop('Wizarding World of Harry Potter', 'Wizarding World of Harry Potter Universal Studios Hollywood'), stop('WaterWorld show', 'WaterWorld Universal Studios Hollywood'), stop('Universal CityWalk', 'Universal CityWalk Hollywood')],
-    lunch: meal('Inside Universal Studios', 'No Indian restaurant inside the park was verified; use park dining for lunch.', 'Universal Studios Hollywood restaurants'),
-    dinner: at('flavor', 'Burbank dinner after the park.'),
-    note: 'Check showtimes and plan seated breaks. This can be a long day on foot.'
+    stops: [stop('Griffith Observatory · Hollywood Sign viewpoint', 'Griffith Observatory Hollywood Sign view', 'See the Sign and city from the Observatory grounds before sunset; no hike required.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
+    lunch: at('flavor', 'Burbank Indian lunch after a slower start.'),
+    dinner: at('weho', 'Indian dinner near Hollywood or West Hollywood.'),
+    note: 'A lighter day after the late arrival. Prioritize Griffith Observatory and choose a short Hollywood walk.'
   },
   {
     date: 'Sun · Dec 6', title: 'Malibu & beaches',
@@ -73,44 +62,44 @@ const plans = [
     note: 'Choose a Westside or downtown focus; crossing all of LA in one day adds traffic.'
   },
   {
-    date: 'Wed · Dec 9', title: 'Los Angeles → Zion',
-    weather: ['Springdale 11° / 0°C', 'Sunny; cold after sunset.', weatherLinks.springdale],
-    stops: [stop('Lake Hollywood Park · Hollywood Sign view', 'Lake Hollywood Park Hollywood Sign', 'Optional catch-up stop from Tuesday; choose this or another short LA stop before leaving.', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', 'Optional downtown food and culture stop if it fits your route; allow extra time for traffic.', true), stop('Los Angeles departure', 'Los Angeles CA', 'Head out by mid-morning if possible. A later start means arriving in Springdale after dark.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA', 'Stop when convenient; keep the drive comfortable.'), stop('St. George dinner stop', 'St George UT', 'Indian dinner or takeaway if restaurant hours and arrival time work.'), stop('Springdale overnight', 'Springdale UT')],
-    lunch: meal('Flexible lunch along I-15', 'Choose a convenient road stop or bring food; allow time to get out and stretch.', 'restaurants near I-15 Barstow CA'),
-    dinner: at('mint', 'Indian dinner or takeaway in St. George if you arrive before closing; otherwise eat locally in Springdale. Confirm hours before leaving.'),
-    note: 'Allow roughly 8–10 hours from LA to Springdale with breaks, plus the one-hour clock change. Optional LA stops and traffic can make arrival later; Zion sightseeing is Thursday.'
+    date: 'Wed · Dec 9', title: 'Universal Studios Hollywood',
+    weather: ['LA 20° / 11°C', 'Sunny outlook.', weatherLinks.la],
+    stops: [stop('Universal Studios Hollywood'), stop('Studio Tour', 'Universal Studios Hollywood Studio Tour'), stop('Super Nintendo World', 'Super Nintendo World Universal Studios Hollywood'), stop('Wizarding World of Harry Potter', 'Wizarding World of Harry Potter Universal Studios Hollywood'), stop('WaterWorld show', 'WaterWorld Universal Studios Hollywood'), stop('Universal CityWalk', 'Universal CityWalk Hollywood')],
+    lunch: meal('Inside Universal Studios', 'No Indian restaurant inside the park was verified; use park dining for lunch.', 'Universal Studios Hollywood restaurants'),
+    dinner: at('flavor', 'Burbank dinner after the park.'),
+    note: 'Check showtimes and plan seated breaks. Rides are optional.'
   },
   {
-    date: 'Thu · Dec 10', title: 'Zion National Park',
-    weather: ['Springdale 12° / 1°C', 'Sunny; canyon mornings are cold.', weatherLinks.springdale],
-    stops: [stop('Zion Visitor Center', 'Zion National Park Visitor Center'), stop('Court of the Patriarchs', 'Court of the Patriarchs Zion'), stop('Zion Canyon Scenic Drive'), stop('Temple of Sinawava', 'Temple of Sinawava Zion'), stop('Riverside Walk', 'Riverside Walk Zion', 'Optional walk.', true), stop('Canyon Overlook', 'Canyon Overlook Trail Zion', 'Optional trail; check footing.', true)],
-    lunch: meal('Park or Springdale local dining', 'No convenient Indian restaurant near Zion was verified.', 'Springdale UT restaurants'),
-    dinner: meal('Springdale local dining', 'St. George has Indian restaurants but requires a separate drive.', 'Springdale UT restaurants'),
-    note: 'Confirm shuttle or private-car access and road conditions before entering the canyon.'
+    date: 'Thu · Dec 10', title: 'Los Angeles → Las Vegas',
+    weather: ['Vegas 16° / 4°C', 'Sunny; cool after sunset.', weatherLinks.vegas],
+    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave in the morning or around midday for a comfortable drive.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA'), stop('Las Vegas hotel check-in', 'Las Vegas NV'), stop('The Venetian & Sphere exterior', 'The Venetian Las Vegas Sphere', 'Short evening look at the resort and the Sphere.', true)],
+    lunch: meal('Flexible lunch along I-15', 'Choose a convenient stop in or near Barstow; bring snacks and water.', 'restaurants near I-15 Barstow CA'),
+    dinner: at('mintvegas', 'Indian dinner near the Strip after checking in; confirm hours.'),
+    note: 'The nonstop LA–Vegas drive is about 4–5 hours; allow longer for traffic and breaks. California and Nevada share the same time zone in December.'
   },
   {
-    date: 'Fri · Dec 11', title: 'Bryce Canyon → Kanab',
-    weather: ['Bryce 5° / -9°C', 'Partly sunny; very cold at the rim.', weatherLinks.bryce],
-    stops: [stop('Red Canyon tunnels', 'Red Canyon Utah'), stop('Sunrise Point', 'Sunrise Point Bryce Canyon', '', true), stop('Sunset Point', 'Sunset Point Bryce Canyon', 'Main overlook.'), stop('Inspiration Point', 'Inspiration Point Bryce Canyon', 'Main overlook.'), stop('Bryce Point', 'Bryce Point Bryce Canyon', '', true), stop('Kanab overnight', 'Kanab UT')],
-    lunch: meal('Bryce Canyon City local dining', 'No convenient Indian restaurant near Bryce was verified.', 'Bryce Canyon City restaurants'),
-    dinner: meal('Kanab local dining', 'No currently open Indian restaurant in Kanab was verified.', 'Kanab UT restaurants'),
-    note: 'Focus on two main overlooks and reach Kanab before dark if conditions allow.'
+    date: 'Fri · Dec 11', title: 'Red Rock & Las Vegas',
+    weather: ['Vegas 17° / 5°C', 'Sunny outlook.', weatherLinks.vegas],
+    stops: [stop('Red Rock Canyon Visitor Center', 'Red Rock Canyon Visitor Center Nevada', 'Reserve timed entry for the scenic drive.'), stop('Red Rock Canyon Scenic Drive', 'Red Rock Canyon Scenic Drive', '13-mile loop with roadside viewpoints; hiking is optional.'), stop('Calico Hills overlook', 'Calico Hills Red Rock Canyon', 'Short scenic photo stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Evening show if operating.')],
+    lunch: meal('Flexible lunch after Red Rock', 'Choose a convenient restaurant on the way back to the city.', 'restaurants near Red Rock Canyon Las Vegas'),
+    dinner: at('taj', 'Indian dinner on the south Strip; confirm hours.'),
+    note: 'Red Rock timed entry is required from 8 AM to 5 PM in December. Keep the rest of the day flexible.'
   },
   {
-    date: 'Sat · Dec 12', title: 'Page, Arizona',
-    weather: ['Page 4° / 0°C', 'Mostly cloudy and chilly.', weatherLinks.page],
-    stops: [stop('Wahweap Overlook', 'Wahweap Overlook Page AZ'), stop('Lake Powell', 'Lake Powell Page AZ'), stop('Glen Canyon Dam'), stop('Antelope Canyon tour', 'Antelope Canyon Page AZ', 'Guided tour; verify stairs and footing.', true), stop('Horseshoe Bend', 'Horseshoe Bend Page AZ', '1.5-mile round-trip walk.', true)],
-    lunch: at('little', 'Indian lunch in Page; listed service is 11:30 AM–2:30 PM.'),
-    dinner: at('little', 'Indian dinner in Page; confirm hours before arriving.'),
-    note: 'Reserve Antelope Canyon only if its walking requirements fit. Horseshoe Bend is optional.'
+    date: 'Sat · Dec 12', title: 'Las Vegas & Sphere',
+    weather: ['Vegas 17° / 4°C', 'Sunny outlook.', weatherLinks.vegas],
+    stops: [stop('The Venetian', 'The Venetian Las Vegas', 'Explore one resort area at a relaxed pace.'), stop('Sphere show', 'Sphere Las Vegas', 'Choose and book a show: Wizard of Oz at 11 AM or 1:45 PM, or Eagles at 8:30 PM, subject to availability.'), stop('Bellagio Conservatory', 'Bellagio Conservatory Las Vegas', 'Optional indoor stop after the show.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Optional evening viewpoint.', true)],
+    lunch: at('mintvegas', 'Indian lunch near the Strip if the showtime allows; otherwise eat near Sphere.'),
+    dinner: at('taj', 'Indian dinner on the south Strip, or choose a restaurant near your hotel.'),
+    note: 'Sphere doors open 45 minutes before the Wizard of Oz show; late seating is not permitted. Book the show first, then arrange other stops.'
   },
   {
-    date: 'Sun · Dec 13', title: 'Grand Canyon → Phoenix',
-    weather: ['Grand Canyon 6° / -8°C', 'Snow or rain possible; check roads.', weatherLinks.grand],
-    stops: [stop('Desert View Watchtower', 'Desert View Watchtower Grand Canyon'), stop('Navajo Point', 'Navajo Point Grand Canyon', '', true), stop('Lipan Point', 'Lipan Point Grand Canyon', '', true), stop('Mather Point', 'Mather Point Grand Canyon'), stop('Yavapai Point', 'Yavapai Point Grand Canyon', '', true), stop('Grand Canyon Village', 'Grand Canyon Village AZ'), stop('Delhi Palace · Flagstaff', 'Delhi Palace Flagstaff AZ', 'Optional Indian lunch only if passing before 2:30 PM.', true)],
-    lunch: meal('Grand Canyon area or Flagstaff', 'No convenient Indian restaurant on the South Rim was verified. Delhi Palace in Flagstaff closes lunch at 2:30 PM.', 'Grand Canyon South Rim restaurants', 'https://flagstaffdelhipalace.com/'),
-    dinner: at('city', 'Indian dinner in Phoenix after returning home.'),
-    note: 'Choose two or three overlooks and leave early if snow or ice affects the return.'
+    date: 'Sun · Dec 13', title: 'Las Vegas → Phoenix',
+    weather: ['Vegas 15° / 3°C', 'Cloudy; afternoon rain possible.', weatherLinks.vegas],
+    stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hoover Dam', 'Hoover Dam', 'Optional viewpoint or visitor center stop; allow extra time for parking and security.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Phoenix arrival', 'Phoenix AZ')],
+    lunch: meal('Flexible road lunch', 'Choose Kingman or another convenient stop. No Indian meal is planned along this leg.', 'restaurants Kingman AZ'),
+    dinner: at('city', 'Indian dinner in Phoenix after returning.'),
+    note: 'Vegas–Phoenix is about 4 hours 40 minutes nonstop; Hoover Dam adds time. Phoenix is one hour ahead of Las Vegas in December. Recheck weather and roads.'
   }
 ];
 
@@ -177,16 +166,15 @@ function openDay(index) {
 }
 const daySkies = [
   ['rain', 'Showers possible'],
-  ['rain', 'Morning shower'],
-  ['rain', 'Passing shower'],
+  ['cloud', 'Clouds & sun'],
   ['cloud', 'Mostly cloudy'],
   ['sun', 'Sunny'],
   ['sun', 'Sunny'],
   ['sun', 'Sunny'],
   ['sun', 'Sunny'],
-  ['cold', 'Cold at the rim'],
-  ['cloud', 'Cloudy & chilly'],
-  ['snow', 'Wintry mix possible']
+  ['sun', 'Sunny'],
+  ['sun', 'Sunny'],
+  ['rain', 'Rain possible']
 ];
 document.querySelectorAll('.day[data-day-index]').forEach(card => {
   const index = Number(card.dataset.dayIndex);
@@ -214,12 +202,11 @@ document.querySelectorAll('.day[data-day-index]').forEach(card => {
     }
   });
 });
-const forecastDates = ['2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13'];
-const forecastPlaces = ['la', 'la', 'la', 'la', 'anaheim', 'la', 'springdale', 'springdale', 'bryce', 'page', 'grand'];
+const forecastDates = ['2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13'];
+const forecastPlaces = ['la', 'la', 'la', 'anaheim', 'la', 'la', 'vegas', 'vegas', 'vegas', 'vegas'];
 const forecastCoordinates = {
   la: [34.0522, -118.2437], anaheim: [33.8366, -117.9143],
-  springdale: [37.1889, -112.9986], bryce: [37.5930, -112.1871],
-  page: [36.9147, -111.4558], grand: [36.0544, -112.1401]
+  vegas: [36.1699, -115.1398]
 };
 function outlook(code, high) {
   if (code >= 71 && code <= 77 || code >= 85 && code <= 86) return ['snow', 'Snow possible'];
@@ -273,7 +260,7 @@ document.getElementById('refresh-weather').addEventListener('click', async () =>
       const code = daily.weather_code[j];
       if (![high, low, code].every(Number.isFinite)) continue;
       daySkies[i] = outlook(code, high);
-      plans[i].weather[0] = `${forecastPlaces[i] === 'grand' ? 'Grand Canyon' : forecastPlaces[i] === 'la' ? 'LA' : forecastPlaces[i][0].toUpperCase() + forecastPlaces[i].slice(1)} ${Math.round(high)}° / ${Math.round(low)}°C`;
+      plans[i].weather[0] = `${forecastPlaces[i] === 'la' ? 'LA' : forecastPlaces[i] === 'vegas' ? 'Vegas' : 'Anaheim'} ${Math.round(high)}° / ${Math.round(low)}°C`;
       plans[i].weather[1] = `${daySkies[i][1]}. Open-Meteo forecast; check conditions before travel.`;
       plans[i].weather[2] = 'https://open-meteo.com/en/docs';
       paintDay(i);
@@ -281,7 +268,7 @@ document.getElementById('refresh-weather').addEventListener('click', async () =>
       updated++;
     }
     if (!updated) throw new Error('Trip dates are outside the available 16-day forecast');
-    const tileDays = [[1, 2, 3, 5], [7], [8], [9], [10]];
+    const tileDays = [[0, 1, 2], [3, 4, 5], [6, 7], [8], [9]];
     document.querySelectorAll('.weather-tile').forEach((tile, tileIndex) => {
       const indices = tileDays[tileIndex].filter(i => plans[i].weather[2] === 'https://open-meteo.com/en/docs');
       if (!indices.length) return;
@@ -295,7 +282,7 @@ document.getElementById('refresh-weather').addEventListener('click', async () =>
       tile.href = 'https://open-meteo.com/en/docs';
     });
     document.getElementById('forecast-source').textContent = 'Refreshed forecast · Open-Meteo';
-    status.textContent = `${updated} of 11 trip days updated · ${new Date().toLocaleString()}`;
+    status.textContent = `${updated} of ${plans.length} trip days updated · ${new Date().toLocaleString()}`;
   } catch (error) {
     status.textContent = `Could not refresh: ${error.message}. Saved forecast remains visible.`;
   } finally {
