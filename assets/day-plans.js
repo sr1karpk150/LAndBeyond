@@ -35,7 +35,7 @@ const plans = [
   {
     date: 'Fri · Dec 4', title: 'Work + Hollywood',
     weather: ['LA 18° / 9°C', 'A morning shower is possible.', weatherLinks.la],
-    stops: [stop('Griffith Observatory', 'Griffith Observatory Los Angeles', 'Aim for the view near sunset.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
+    stops: [stop('Griffith Observatory · Hollywood Sign viewpoint', 'Griffith Observatory Hollywood Sign view', 'See the Sign and city from the Observatory grounds before sunset; no hike required.'), stop('Hollywood Walk of Fame', 'Hollywood Walk of Fame Los Angeles'), stop('TCL Chinese Theatre', 'TCL Chinese Theatre Hollywood'), stop('Dolby Theatre', 'Dolby Theatre Hollywood')],
     lunch: at('flavor', 'Burbank lunch if the work schedule allows.'),
     dinner: at('flavor'),
     note: 'Keep Hollywood stops short after work, especially if rain lingers.'
@@ -67,7 +67,7 @@ const plans = [
   {
     date: 'Tue · Dec 8', title: 'Los Angeles highlights',
     weather: ['LA 20° / 11°C', 'Sunny outlook.', weatherLinks.la],
-    stops: [stop('Getty Center', 'Getty Center Los Angeles', 'Main art and culture stop.'), stop('Beverly Hills Sign', 'Beverly Hills Sign', '', true), stop('Rodeo Drive', 'Rodeo Drive Beverly Hills', '', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', '', true), stop('Urban Light at LACMA', 'Urban Light LACMA', '', true), stop('The Grove', 'The Grove Los Angeles', '', true), stop('Olvera Street', 'Olvera Street Los Angeles', 'Additional cultural option.', true)],
+    stops: [stop('Getty Center', 'Getty Center Los Angeles', 'Main art and culture stop.'), stop('Lake Hollywood Park · Hollywood Sign view', 'Lake Hollywood Park Hollywood Sign', 'Optional closer photo stop if time and traffic allow; no hike required.', true), stop('Beverly Hills Sign', 'Beverly Hills Sign', '', true), stop('Rodeo Drive', 'Rodeo Drive Beverly Hills', '', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', '', true), stop('Urban Light at LACMA', 'Urban Light LACMA', '', true), stop('The Grove', 'The Grove Los Angeles', '', true), stop('Olvera Street', 'Olvera Street Los Angeles', 'Additional cultural option.', true)],
     lunch: at('weho'),
     dinner: at('flavor', 'Burbank dinner after the city day.'),
     note: 'Choose a Westside or downtown focus; crossing all of LA in one day adds traffic.'
