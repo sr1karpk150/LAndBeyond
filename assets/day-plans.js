@@ -75,10 +75,10 @@ const plans = [
   {
     date: 'Wed · Dec 9', title: 'Los Angeles → Zion',
     weather: ['Springdale 11° / 0°C', 'Sunny; cold after sunset.', weatherLinks.springdale],
-    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave around 6 AM PST.'), stop('St. George meal stop', 'St George UT'), stop('Springdale overnight', 'Springdale UT')],
-    lunch: at('mint', 'Indian lunch in St. George before Zion.'),
-    dinner: meal('Springdale local dining', 'No convenient Indian restaurant in Springdale was verified.', 'Springdale UT restaurants'),
-    note: 'Allow 7–9 hours plus stops and the one-hour time change.'
+    stops: [stop('Lake Hollywood Park · Hollywood Sign view', 'Lake Hollywood Park Hollywood Sign', 'Optional catch-up stop from Tuesday; choose this or another short LA stop before leaving.', true), stop('Grand Central Market', 'Grand Central Market Los Angeles', 'Optional downtown food and culture stop if it fits your route; allow extra time for traffic.', true), stop('Los Angeles departure', 'Los Angeles CA', 'Head out by mid-morning if possible. A later start means arriving in Springdale after dark.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA', 'Stop when convenient; keep the drive comfortable.'), stop('St. George dinner stop', 'St George UT', 'Indian dinner or takeaway if restaurant hours and arrival time work.'), stop('Springdale overnight', 'Springdale UT')],
+    lunch: meal('Flexible lunch along I-15', 'Choose a convenient road stop or bring food; allow time to get out and stretch.', 'restaurants near I-15 Barstow CA'),
+    dinner: at('mint', 'Indian dinner or takeaway in St. George if you arrive before closing; otherwise eat locally in Springdale. Confirm hours before leaving.'),
+    note: 'Allow roughly 8–10 hours from LA to Springdale with breaks, plus the one-hour clock change. Optional LA stops and traffic can make arrival later; Zion sightseeing is Thursday.'
   },
   {
     date: 'Thu · Dec 10', title: 'Zion National Park',
