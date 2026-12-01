@@ -24,7 +24,7 @@ const plans = [
   {
     date: 'Fri · Dec 4', title: 'Phoenix → Los Angeles',
     weather: ['LA 18° / 9°C', 'Cloudy; a shower is possible.', weatherLinks.la],
-    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Finish work, then leave around 4 PM MST if practical.'), stop('Palm Desert meal stop', 'Palm Desert CA', 'Dinner only if arrival is before restaurant closing.'), stop('Burbank hotel · six-night base', 'Burbank CA')],
+    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Finish work, then leave around 4 PM MST if practical.'), stop('Palm Desert meal stop', 'Palm Desert CA', 'Dinner only if arrival is before restaurant closing.'), stop('Ramada by Wyndham Burbank Airport · check-in', 'Ramada by Wyndham Burbank Airport 2900 N San Fernando Blvd Burbank CA', 'Reserved for December 4–10. Call ahead if arrival may be after midnight.')],
     lunch: meal('Before departure in Phoenix', 'Eat before the evening drive or bring a simple road meal.'),
     dinner: at('monsoon', 'Indian dinner in Palm Desert if arrival is before closing; otherwise take a flexible road meal.'),
     note: 'Expect a late LA arrival after the Friday evening drive. Arizona is one hour ahead of California in December.'
@@ -72,7 +72,7 @@ const plans = [
   {
     date: 'Thu · Dec 10', title: 'Los Angeles → Las Vegas',
     weather: ['Vegas 16° / 4°C', 'Sunny; cool after sunset.', weatherLinks.vegas],
-    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave in the morning or around midday for a comfortable drive.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA'), stop('Las Vegas hotel check-in', 'Las Vegas NV'), stop('The Venetian & Sphere exterior', 'The Venetian Las Vegas Sphere', 'Short evening look at the resort and the Sphere.', true)],
+    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave in the morning or around midday for a comfortable drive.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA'), stop('Trump International Hotel Las Vegas · check-in', 'Trump International Hotel Las Vegas 2000 Fashion Show Dr Las Vegas NV', 'Airbnb reservation requested for Dec 10–13; confirm acceptance and check-in details before travel.'), stop('The Venetian & Sphere exterior', 'The Venetian Las Vegas Sphere', 'Short evening look at the resort and the Sphere.', true)],
     lunch: meal('Flexible lunch along I-15', 'Choose a convenient stop in or near Barstow; bring snacks and water.', 'restaurants near I-15 Barstow CA'),
     dinner: at('mintvegas', 'Indian dinner near the Strip after checking in; confirm hours.'),
     note: 'The nonstop LA–Vegas drive is about 4–5 hours; allow longer for traffic and breaks. California and Nevada share the same time zone in December.'
@@ -96,10 +96,10 @@ const plans = [
   {
     date: 'Sun · Dec 13', title: 'Las Vegas → Phoenix',
     weather: ['Vegas 15° / 3°C', 'Cloudy; afternoon rain possible.', weatherLinks.vegas],
-    stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hoover Dam exterior viewpoints', 'Hoover Dam', 'Optional outdoor view only; allow extra time for parking and security.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Phoenix arrival', 'Phoenix AZ')],
+    stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hemenway Valley Park', 'Hemenway Valley Park Boulder City NV', 'Optional Lake Mead view; bighorn sheep sightings are never guaranteed.', true), stop('Lakeview Scenic Overlook', 'Lakeview Scenic Overlook Hoover Dam Access Road NV', 'Optional roadside panorama on the Hoover Dam approach.', true), stop('Hoover Dam exterior viewpoints', 'Hoover Dam', 'Optional outdoor view only; allow extra time for parking and security.', true), stop('Willow Beach Scenic Overlook', 'Willow Beach Scenic Overlook US 93 AZ', 'Optional roadside view of Black Canyon and the Colorado River.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Joshua Forest Scenic Road', 'Joshua Forest Scenic Road US 93 AZ', 'Optional scenery along US 93 between Wikieup and Wickenburg; stop only at a safe designated pullout.', true), stop('Phoenix arrival', 'Phoenix AZ')],
     lunch: meal('Flexible road lunch', 'Choose Kingman or another convenient stop. No Indian meal is planned along this leg.', 'restaurants Kingman AZ'),
     dinner: at('city', 'Indian dinner in Phoenix after returning.'),
-    note: 'Vegas–Phoenix is about 4 hours 40 minutes nonstop; Hoover Dam adds time. Phoenix is one hour ahead of Las Vegas in December. Recheck weather and roads.'
+    note: 'All viewpoints are optional; choose based on daylight, weather, and energy. Hoover Dam adds time. Phoenix is one hour ahead of Las Vegas in December. Recheck weather and roads.'
   }
 ];
 
