@@ -9,7 +9,7 @@ const restaurants = {
   flavor: ['Flavor of India · Burbank', '161 E Orange Grove Ave; lunch and dinner daily.', 'Flavor of India Burbank CA', 'https://flavorofindia.com/store-location/burbank/'],
   weho: ['Flavor of India · West Hollywood', '7950 Sunset Blvd; lunch or dinner during the LA day.', 'Flavor of India West Hollywood CA', 'https://flavorofindia.com/contact/'],
   fitoor: ['Fitoor · Santa Monica', '1755 Ocean Ave; Indian food near the pier.', 'Fitoor Santa Monica CA', 'https://www.eatdrinkfitoor.com/santa-monica-ca'],
-  urban: ['Urban Punjab · Garden Grove', '12549 Harbor Blvd; near the Anaheim stay.', 'Urban Punjab Garden Grove CA', 'https://theurbanpunjab.com/'],
+  urban: ['Urban Punjab · Garden Grove', '12549 Harbor Blvd; an optional detour from Disneyland before returning to Burbank.', 'Urban Punjab Garden Grove CA', 'https://theurbanpunjab.com/'],
   mintvegas: ['Mint Indian Bistro · Near the Strip', '730 E Flamingo Rd; a short drive from the central Strip.', 'Mint Indian Bistro Near The Strip Las Vegas', 'https://pages.mintbistro.com/locations/flamingo-las-vegas/'],
   taj: ['Taj Palace · Las Vegas Strip', '115 E Tropicana Ave, inside OYO Hotel & Casino; confirm service hours.', 'Taj Palace OYO Las Vegas', 'https://tajpalacevegas.com/'],
   city: ['City of Spice · Phoenix', '2945 E Bell Rd; Sunday dinner after the drive.', 'City of Spice Phoenix AZ', 'https://cityofspice.com/']
@@ -24,7 +24,7 @@ const plans = [
   {
     date: 'Fri · Dec 4', title: 'Phoenix → Los Angeles',
     weather: ['LA 18° / 9°C', 'Cloudy; a shower is possible.', weatherLinks.la],
-    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Finish work, then leave around 4 PM MST if practical.'), stop('Palm Desert meal stop', 'Palm Desert CA', 'Dinner only if arrival is before restaurant closing.'), stop('Glendale / Burbank overnight', 'Burbank CA')],
+    stops: [stop('Phoenix departure', 'Phoenix AZ', 'Finish work, then leave around 4 PM MST if practical.'), stop('Palm Desert meal stop', 'Palm Desert CA', 'Dinner only if arrival is before restaurant closing.'), stop('Burbank hotel · six-night base', 'Burbank CA')],
     lunch: meal('Before departure in Phoenix', 'Eat before the evening drive or bring a simple road meal.'),
     dinner: at('monsoon', 'Indian dinner in Palm Desert if arrival is before closing; otherwise take a flexible road meal.'),
     note: 'Expect a late LA arrival after the Friday evening drive. Arizona is one hour ahead of California in December.'
@@ -40,18 +40,18 @@ const plans = [
   {
     date: 'Sun · Dec 6', title: 'Malibu & beaches',
     weather: ['LA 19° / 10°C', 'Mostly cloudy outlook; recheck the coast.', weatherLinks.la],
-    stops: [stop('El Matador State Beach', 'El Matador State Beach Malibu', '', true), stop('Point Dume', 'Point Dume Malibu', '', true), stop('Malibu Pier'), stop('Venice Canals', 'Venice Canals Los Angeles', '', true), stop('Venice Beach', 'Venice Beach California', '', true), stop('Santa Monica Pier', 'Santa Monica Pier', 'Aim for sunset if timing works.')],
+    stops: [stop('El Matador State Beach', 'El Matador State Beach Malibu', '', true), stop('Point Dume', 'Point Dume Malibu', '', true), stop('Malibu Pier'), stop('Venice Canals', 'Venice Canals Los Angeles', '', true), stop('Venice Beach', 'Venice Beach California', '', true), stop('Santa Monica Pier', 'Santa Monica Pier', 'Aim for sunset if timing works.'), stop('Return to Burbank hotel', 'Burbank CA', 'Allow for evening traffic after Santa Monica.')],
     lunch: at('fitoor', 'Indian lunch near Santa Monica Pier, between coastal stops.'),
-    dinner: at('urban', 'Indian dinner near the Anaheim overnight stop.'),
-    note: 'Choose Malibu Pier and Santa Monica Pier first; other beach stops depend on traffic and energy.'
+    dinner: at('flavor', 'Indian dinner in Burbank if you return before closing; otherwise eat near Santa Monica before the drive.'),
+    note: 'Choose Malibu Pier and Santa Monica Pier first; other stops depend on traffic. Return to the same Burbank hotel after sunset.'
   },
   {
     date: 'Mon · Dec 7', title: 'Disneyland Park',
     weather: ['Anaheim 21° / 10°C', 'Sunny outlook; cool after dark.', weatherLinks.anaheim],
-    stops: [stop('Disneyland Park', 'Disneyland Park Anaheim'), stop('Star Wars: Galaxy’s Edge', 'Star Wars Galaxys Edge Disneyland'), stop('Holiday parade', 'Disneyland holiday parade', '', true), stop('Nighttime entertainment', 'Disneyland fireworks', '', true)],
+    stops: [stop('Burbank hotel departure', 'Burbank CA', 'Allow extra time for the drive to Anaheim.'), stop('Disneyland Park', 'Disneyland Park Anaheim'), stop('Star Wars: Galaxy’s Edge', 'Star Wars Galaxys Edge Disneyland'), stop('Holiday parade', 'Disneyland holiday parade', '', true), stop('Nighttime entertainment', 'Disneyland fireworks', '', true), stop('Return to Burbank hotel', 'Burbank CA', 'Expect a longer drive after the park.')],
     lunch: meal('Inside Disneyland Park', 'No convenient Indian meal inside the park was verified; use park dining.', 'Disneyland Park restaurants'),
-    dinner: at('urban', 'Indian dinner after leaving the park.'),
-    note: 'Use shows and seated breaks to pace the full park day.'
+    dinner: at('urban', 'Optional Indian dinner in Garden Grove before the Burbank drive; it adds a detour. Otherwise use park dining or eat near the hotel if timing allows.'),
+    note: 'Use shows and seated breaks to pace the full park day. Budget for the round trip to Burbank.'
   },
   {
     date: 'Tue · Dec 8', title: 'Los Angeles highlights',
