@@ -51,7 +51,7 @@ const plans = [
     stops: [stop('Burbank hotel departure', 'Burbank CA', 'Allow extra time for the drive to Anaheim.'), stop('Disneyland Park', 'Disneyland Park Anaheim'), stop('Star Wars: Galaxy’s Edge', 'Star Wars Galaxys Edge Disneyland'), stop('Holiday parade', 'Disneyland holiday parade', '', true), stop('Nighttime entertainment', 'Disneyland fireworks', '', true), stop('Return to Burbank hotel', 'Burbank CA', 'Expect a longer drive after the park.')],
     lunch: meal('Inside Disneyland Park', 'No convenient Indian meal inside the park was verified; use park dining.', 'Disneyland Park restaurants'),
     dinner: at('urban', 'Optional Indian dinner in Garden Grove before the Burbank drive; it adds a detour. Otherwise use park dining or eat near the hotel if timing allows.'),
-    note: 'Use shows and seated breaks to pace the full park day. Budget for the round trip to Burbank.'
+    note: 'Disneyland Park tickets are booked for Dec 7. Verify the park reservation for that date. Use shows and seated breaks to pace the day, and budget for the round trip to Burbank.'
   },
   {
     date: 'Tue · Dec 8', title: 'Los Angeles highlights',
