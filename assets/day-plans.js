@@ -72,30 +72,30 @@ const plans = [
   {
     date: 'Thu · Dec 10', title: 'Los Angeles → Las Vegas',
     weather: ['Vegas 16° / 4°C', 'Sunny; cool after sunset.', weatherLinks.vegas],
-    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave in the morning or around midday for a comfortable drive.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA'), stop('Trump International Hotel Las Vegas · check-in', 'Trump International Hotel Las Vegas 2000 Fashion Show Dr Las Vegas NV', 'Airbnb reservation requested for Dec 10–13; confirm acceptance and check-in details before travel.'), stop('The Venetian & Sphere exterior', 'The Venetian Las Vegas Sphere', 'Short evening look at the resort and the Sphere.', true)],
+    stops: [stop('Los Angeles departure', 'Los Angeles CA', 'Leave in the morning or around midday for a comfortable drive.'), stop('I-15 lunch and stretch break', 'restaurants near I-15 Barstow CA'), stop('Travelsuites Inn · check-in', 'Travelsuites Inn 2830 S Las Vegas Blvd Las Vegas NV', 'Reserved for Dec 10–13. Check-in starts at 3 PM; free guest parking.'), stop('Short Strip evening', 'SAHARA Las Vegas', 'See one nearby resort area after the drive, only if energy allows.', true)],
     lunch: meal('Flexible lunch along I-15', 'Choose a convenient stop in or near Barstow; bring snacks and water.', 'restaurants near I-15 Barstow CA'),
     dinner: at('mintvegas', 'Indian dinner near the Strip after checking in; confirm hours.'),
     note: 'The nonstop LA–Vegas drive is about 4–5 hours; allow longer for traffic and breaks. California and Nevada share the same time zone in December.'
   },
   {
-    date: 'Fri · Dec 11', title: 'Red Rock & Las Vegas',
-    weather: ['Vegas 17° / 5°C', 'Sunny outlook.', weatherLinks.vegas],
-    stops: [stop('Red Rock Canyon Scenic Drive', 'Red Rock Canyon Scenic Drive', 'Reserve timed entry for the 13-mile loop; hiking is optional.'), stop('Calico Hills overlook', 'Calico Hills Red Rock Canyon', 'Short scenic photo stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Evening show if operating.')],
-    lunch: meal('Flexible lunch after Red Rock', 'Choose a convenient restaurant on the way back to the city.', 'restaurants near Red Rock Canyon Las Vegas'),
-    dinner: at('taj', 'Indian dinner on the south Strip; confirm hours.'),
-    note: 'Red Rock timed entry is required from 8 AM to 5 PM in December. Keep the rest of the day flexible.'
+    date: 'Fri · Dec 11', title: 'Sphere & Las Vegas Strip',
+    weather: ['Vegas 17° / 4°C', 'Mostly sunny; cool after sunset.', weatherLinks.vegas],
+    stops: [stop('Sphere · Wizard of Oz', 'Sphere Las Vegas', 'Plan for the 11 AM show, subject to ticket availability. Aim to arrive by 10:15 AM.'), stop('The Venetian', 'The Venetian Las Vegas', 'Explore one resort area after the show.'), stop('Bellagio Conservatory', 'Bellagio Conservatory Las Vegas', 'Optional indoor stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Optional evening viewpoint if operating.', true)],
+    lunch: at('mintvegas', 'Indian lunch after the show if convenient; otherwise eat near Sphere.'),
+    dinner: at('taj', 'Indian dinner on the south Strip, or choose a restaurant near your hotel.'),
+    note: 'For the 11 AM show, leave Travelsuites around 9–9:15 AM if using the SAHARA Monorail Station. The station and Sphere both require some walking. Book tickets before fixing the day’s timing.'
   },
   {
-    date: 'Sat · Dec 12', title: 'Las Vegas & Sphere',
-    weather: ['Vegas 17° / 4°C', 'Sunny outlook.', weatherLinks.vegas],
-    stops: [stop('The Venetian', 'The Venetian Las Vegas', 'Explore one resort area at a relaxed pace.'), stop('Sphere show', 'Sphere Las Vegas', 'Choose and book a show: Wizard of Oz at 11 AM or 1:45 PM, or Eagles at 8:30 PM, subject to availability.'), stop('Bellagio Conservatory', 'Bellagio Conservatory Las Vegas', 'Optional indoor stop after the show.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Optional evening viewpoint.', true)],
-    lunch: at('mintvegas', 'Indian lunch near the Strip if the showtime allows; otherwise eat near Sphere.'),
-    dinner: at('taj', 'Indian dinner on the south Strip, or choose a restaurant near your hotel.'),
-    note: 'Sphere doors open 45 minutes before the Wizard of Oz show; late seating is not permitted. Book the show first, then arrange other stops.'
+    date: 'Sat · Dec 12', title: 'Red Rock Canyon scenic drive',
+    weather: ['Vegas 16° / 3°C', 'Plenty of sun; chilly morning.', weatherLinks.vegas],
+    stops: [stop('Red Rock Canyon Scenic Drive', 'Red Rock Canyon Scenic Drive', 'Reserve an early timed-entry slot for the 13-mile loop; hiking is optional.'), stop('Calico Hills overlook', 'Calico Hills Red Rock Canyon', 'Short scenic photo stop.', true), stop('Las Vegas return', 'Travelsuites Inn 2830 S Las Vegas Blvd Las Vegas NV', 'Keep the afternoon open for lunch and rest.')],
+    lunch: meal('Flexible lunch after Red Rock', 'Choose a convenient restaurant on the way back to the city.', 'restaurants near Red Rock Canyon Las Vegas'),
+    dinner: at('mintvegas', 'Indian dinner near the Strip if convenient; otherwise eat near the hotel.'),
+    note: 'Saturday is busier at Red Rock; 9 AM–3 PM is the peak window. Reserve an early entry, use designated viewpoints, and return before the 5 PM December closing time.'
   },
   {
     date: 'Sun · Dec 13', title: 'Las Vegas → Phoenix',
-    weather: ['Vegas 15° / 3°C', 'Cloudy; afternoon rain possible.', weatherLinks.vegas],
+    weather: ['Vegas 14° / 2°C', 'Partly sunny; recheck before driving.', weatherLinks.vegas],
     stops: [stop('Las Vegas departure', 'Las Vegas NV', 'Leave in the morning for a relaxed return.'), stop('Hemenway Valley Park', 'Hemenway Valley Park Boulder City NV', 'Optional Lake Mead view; bighorn sheep sightings are never guaranteed.', true), stop('Lakeview Scenic Overlook', 'Lakeview Scenic Overlook Hoover Dam Access Road NV', 'Optional roadside panorama on the Hoover Dam approach.', true), stop('Hoover Dam exterior viewpoints', 'Hoover Dam', 'Optional outdoor view only; allow extra time for parking and security.', true), stop('Willow Beach Scenic Overlook', 'Willow Beach Scenic Overlook US 93 AZ', 'Optional roadside view of Black Canyon and the Colorado River.', true), stop('Kingman road break', 'Kingman AZ', 'Convenient lunch and stretch stop.'), stop('Joshua Forest Scenic Road', 'Joshua Forest Scenic Road US 93 AZ', 'Optional scenery along US 93 between Wikieup and Wickenburg; stop only at a safe designated pullout.', true), stop('Phoenix arrival', 'Phoenix AZ')],
     lunch: meal('Flexible road lunch', 'Choose Kingman or another convenient stop. No Indian meal is planned along this leg.', 'restaurants Kingman AZ'),
     dinner: at('city', 'Indian dinner in Phoenix after returning.'),
@@ -119,7 +119,7 @@ function openDay(index) {
   document.getElementById('dialog-temperature').textContent = plan.weather[0];
   document.getElementById('dialog-forecast').textContent = plan.weather[1];
   document.getElementById('dialog-weather-link').href = plan.weather[2];
-  document.getElementById('dialog-weather-source').textContent = plan.weather[2].includes('open-meteo.com') ? 'Open-Meteo · refreshed forecast' : 'AccuWeather outlook · checked Nov 30';
+  document.getElementById('dialog-weather-source').textContent = plan.weather[2].includes('open-meteo.com') ? 'Open-Meteo · refreshed forecast' : 'AccuWeather outlook · checked Dec 2';
   document.getElementById('dialog-note').textContent = plan.note;
   const stops = document.getElementById('dialog-stops');
   stops.replaceChildren();
