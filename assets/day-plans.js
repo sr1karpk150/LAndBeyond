@@ -80,10 +80,10 @@ const plans = [
   {
     date: 'Fri · Dec 11', title: 'Sphere & Las Vegas Strip',
     weather: ['Vegas 17° / 4°C', 'Mostly sunny; cool after sunset.', weatherLinks.vegas],
-    stops: [stop('Sphere · Wizard of Oz', 'Sphere Las Vegas', 'Plan for the 11 AM show, subject to ticket availability. Aim to arrive by 10:15 AM.'), stop('The Venetian', 'The Venetian Las Vegas', 'Explore one resort area after the show.'), stop('Bellagio Conservatory', 'Bellagio Conservatory Las Vegas', 'Optional indoor stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Optional evening viewpoint if operating.', true)],
+    stops: [stop('Sphere · Wizard of Oz', 'Sphere Las Vegas', 'Tickets booked for the 11 AM show. Aim to arrive by 10:15 AM.'), stop('The Venetian', 'The Venetian Las Vegas', 'Explore one resort area after the show.'), stop('Bellagio Conservatory', 'Bellagio Conservatory Las Vegas', 'Optional indoor stop.', true), stop('Bellagio Fountains', 'Fountains of Bellagio Las Vegas', 'Optional evening viewpoint if operating.', true)],
     lunch: at('mintvegas', 'Indian lunch after the show if convenient; otherwise eat near Sphere.'),
     dinner: at('taj', 'Indian dinner on the south Strip, or choose a restaurant near your hotel.'),
-    note: 'For the 11 AM show, leave Travelsuites around 9–9:15 AM if using the SAHARA Monorail Station. The station and Sphere both require some walking. Book tickets before fixing the day’s timing.'
+    note: 'For the booked 11 AM show, leave Travelsuites around 9–9:15 AM if using the SAHARA Monorail Station. The station and Sphere both require some walking. Check the ticket for entry details.'
   },
   {
     date: 'Sat · Dec 12', title: 'Red Rock Canyon scenic drive',
