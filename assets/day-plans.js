@@ -67,7 +67,7 @@ const plans = [
     stops: [stop('Universal Studios Hollywood'), stop('Studio Tour', 'Universal Studios Hollywood Studio Tour'), stop('Super Nintendo World', 'Super Nintendo World Universal Studios Hollywood'), stop('Wizarding World of Harry Potter', 'Wizarding World of Harry Potter Universal Studios Hollywood'), stop('WaterWorld show', 'WaterWorld Universal Studios Hollywood'), stop('Universal CityWalk', 'Universal CityWalk Hollywood')],
     lunch: meal('Inside Universal Studios', 'No Indian restaurant inside the park was verified; use park dining for lunch.', 'Universal Studios Hollywood restaurants'),
     dinner: at('flavor', 'Burbank dinner after the park.'),
-    note: 'Check showtimes and plan seated breaks. Rides are optional.'
+    note: 'Universal Studios Hollywood tickets are booked for Dec 9. Check showtimes and plan seated breaks. The Studio Tour is included; rides are optional.'
   },
   {
     date: 'Thu · Dec 10', title: 'Los Angeles → Las Vegas',
