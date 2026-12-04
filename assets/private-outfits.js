@@ -28,14 +28,23 @@
     });
   }
 
-  function cropLook(board, panel) {
+  function cropLook(board, panel, boardIndex) {
     const canvas = document.createElement('canvas');
-    canvas.width = Math.round(board.naturalWidth / 5);
-    canvas.height = board.naturalHeight;
+    const boundaries = [
+      [0, 307, 615, 921, 1221, 1536],
+      [0, 314, 608, 894, 1186, 1536]
+    ][boardIndex];
+    const scale = board.naturalWidth / 1536;
+    const left = boundaries[panel] * scale;
+    const panelWidth = (boundaries[panel + 1] - boundaries[panel]) * scale;
+    const sideInset = Math.round(12 * scale);
+    const verticalInset = Math.round(board.naturalHeight * .05);
+    canvas.width = Math.round(panelWidth - sideInset * 2);
+    canvas.height = board.naturalHeight - verticalInset * 2;
     canvas.getContext('2d').drawImage(
       board,
-      panel * board.naturalWidth / 5, 0,
-      board.naturalWidth / 5, board.naturalHeight,
+      left + sideInset, verticalInset,
+      panelWidth - sideInset * 2, board.naturalHeight - verticalInset * 2,
       0, 0, canvas.width, canvas.height
     );
     return canvas.toDataURL('image/webp', .9);
@@ -43,8 +52,8 @@
 
   function renderLookbook(data, boards) {
     const sections = [
-      { title: 'Los Angeles · Dec 4–8', looks: data.looks.slice(0, 5), board: boards[0] },
-      { title: 'LA to Las Vegas · Dec 9–13', looks: data.looks.slice(5), board: boards[1] }
+      { title: 'Los Angeles · Dec 4–8', looks: data.looks.slice(0, 5), board: boards[0], boardIndex: 0 },
+      { title: 'LA to Las Vegas · Dec 9–13', looks: data.looks.slice(5), board: boards[1], boardIndex: 1 }
     ];
     const fragment = document.createDocumentFragment();
     for (const section of sections) {
@@ -57,7 +66,7 @@
         card.className = 'outfit-card';
         const image = document.createElement('img');
         image.alt = `Outfit for ${look.date}: ${look.clothes}`;
-        image.src = cropLook(section.board, index);
+        image.src = cropLook(section.board, index, section.boardIndex);
         const body = document.createElement('div');
         body.className = 'outfit-card-body';
         const date = document.createElement('strong');
